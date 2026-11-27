@@ -16,6 +16,7 @@ class Settings:
     APP_NAME = "ContextBasedRAG"
 
     GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY", "").strip()
+    LLM_BASE_URL = os.getenv("LLM_BASE_URL", "https://generativelanguage.googleapis.com/v1beta/openai/").strip()
     GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
     # Used when the quota of GEMINI_MODEL is used up (a free key allows it only 20 requests a day)
     GEMINI_BACKUP_MODEL = os.getenv("GEMINI_BACKUP_MODEL", "gemini-2.5-flash-lite").strip()
